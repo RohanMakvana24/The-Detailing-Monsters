@@ -1,0 +1,6 @@
+{
+  "name": "The Detailing Monsters",
+  "description": "Premium automotive detailing, ceramic coating, and paint protection film studio in Rajkot, Gujarat, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
